@@ -13,7 +13,7 @@ function createBot() {
   })
   bot.on('spawn', () => {
     setTimeout(() => {
-      bot.chat('/login Rupamsahoo')
+      bot.chat('/register Rupamsahoo Rupamsahoo')
     }, 2000)
     setInterval(() => {
       bot.setControlState('jump', true)
