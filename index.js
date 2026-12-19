@@ -5,7 +5,7 @@ app.use(express.json())
 let bot = null
 function createBot() {
   bot = mineflayer.createBot({
-    host: 'tester.mcsh.gg',
+    host: '148.113.1.119',
     port: 25565,
     username: 'PhilosophyBot',
     version: '1.21.1',
